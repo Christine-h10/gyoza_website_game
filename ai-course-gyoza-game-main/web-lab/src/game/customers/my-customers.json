@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "name": "日本背包客小葵",
+    "intro": "拿著美食地圖找鍋貼",
+    "budget": 110,
+    "wants": ["招牌鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 3, 5],
+    "count": 6,
+    "lines": {
+      "bought": "招牌鍋貼好酥脆！",
+      "hated_on_menu": "這個我不敢吃呢。",
+      "not_on_menu": "地圖上的菜沒賣嗎？",
+      "sold_out": "賣完了？我走好遠耶。",
+      "too_expensive": "超出我的旅費了。"
+    }
+  },
+  {
+    "name": "美國遊客艾瑪",
+    "intro": "第一次來台灣的旅人",
+    "budget": 150,
+    "wants": ["玉米鍋貼", "豆漿"],
+    "hates": null,
+    "days": [2, 4, 5],
+    "count": 5,
+    "lines": {
+      "bought": "玉米鍋貼太好吃了！",
+      "hated_on_menu": "抱歉，這個我不行。",
+      "not_on_menu": "沒有想試的，好可惜。",
+      "sold_out": "賣完了，明天再來。",
+      "too_expensive": "這價格有點嚇到我。"
+    }
+  },
+  {
+    "name": "韓國交換生俊浩",
+    "intro": "預算有限也要嘗鮮",
+    "budget": 70,
+    "wants": ["酸辣湯", "豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4],
+    "count": 4,
+    "lines": {
+      "bought": "酸辣湯好暖，讚！",
+      "hated_on_menu": "這味道我先跳過。",
+      "not_on_menu": "沒有想喝的湯啊。",
+      "sold_out": "晚一步就賣完了。",
+      "too_expensive": "學生旅費不夠啦。"
+    }
+  },
+  {
+    "name": "泰國遊客娜拉",
+    "intro": "愛吃酸辣的美食迷",
+    "budget": 120,
+    "wants": ["韭菜鍋貼", "酸辣湯"],
+    "hates": null,
+    "days": [1, 4, 5],
+    "count": 5,
+    "lines": {
+      "bought": "酸辣湯很對我的味！",
+      "hated_on_menu": "這個我先不試了。",
+      "not_on_menu": "沒有想吃的，可惜。",
+      "sold_out": "賣完了？好想吃喔。",
+      "too_expensive": "比我想的貴一些。"
+    }
+  },
+  {
+    "name": "法國攝影師路易",
+    "intro": "邊拍街景邊找小吃",
+    "budget": 130,
+    "wants": ["招牌鍋貼", "豆漿"],
+    "hates": null,
+    "days": [2, 3, 5],
+    "count": 4,
+    "lines": {
+      "bought": "好吃又好拍！",
+      "hated_on_menu": "這道不合我口味。",
+      "not_on_menu": "招牌菜今天沒有嗎？",
+      "sold_out": "來晚了，只能拍照。",
+      "too_expensive": "我的旅費要省著花。"
+    }
+  },
+  {
+    "name": "香港自由行阿欣",
+    "intro": "排好行程來吃鍋貼",
+    "budget": 140,
+    "wants": ["玉米鍋貼", "紅茶"],
+    "hates": null,
+    "days": [3, 4],
+    "count": 6,
+    "lines": {
+      "bought": "行程裡最好吃的一站！",
+      "hated_on_menu": "這個我不吃喔。",
+      "not_on_menu": "攻略上的菜沒有賣？",
+      "sold_out": "排到我就賣完了。",
+      "too_expensive": "超出今天的預算了。"
+    }
+  }
+]
