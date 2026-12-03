@@ -11,5 +11,16 @@ import { MIN_STARS, MAX_STARS } from '../config.js';
 //   unsatisfied  不滿的客人數
 // 回傳：打烊後的新星等
 export function updateStars({ stars, satisfied, neutral, unsatisfied }) {
-  return stars;
+  const total = satisfied + neutral + unsatisfied;
+  if (total === 0) return stars;
+
+  const satisfiedPct = (satisfied * 100) / total;
+  const unsatisfiedPct = (unsatisfied * 100) / total;
+  let change = 0;
+  if (satisfiedPct >= 75) change = 1;
+  else if (satisfiedPct >= 60) change = 0.5;
+  else if (satisfiedPct < 15 || unsatisfiedPct >= 40) change = -1;
+  else if (satisfiedPct < 30 || unsatisfiedPct >= 25) change = -0.5;
+
+  return Math.min(MAX_STARS, Math.max(MIN_STARS, stars + change));
 }
