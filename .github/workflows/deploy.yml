@@ -18,7 +18,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     defaults:
       run:
-        working-directory: ai-course-gyoza-game-main/web-lab
+        working-directory: web-lab
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,6 +29,6 @@ jobs:
       - run: npm run build -- --base=/gyoza_website_game/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ai-course-gyoza-game-main/web-lab/dist
+          path: web-lab/dist
       - id: deploy
         uses: actions/deploy-pages@v4
